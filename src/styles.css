@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+:root,
+:root[data-paper-mode='dark'] {
+  /* Sioyek Dark Paper — obsidian slate workstation, low-glare reading sheet, warm amber portals */
+  --syk-bg: #111317;
+  --syk-rail: #15181e;
+  --syk-paper: #191d24;
+  --syk-surface: #1e232c;
+  --syk-surface-subtle: #242a35;
+  --syk-surface-hover: #2c3442;
+  --syk-border: #2a303c;
+  --syk-border-strong: #3b4455;
+
+  --syk-text: #ebe7df;
+  --syk-text-secondary: #c5c0b5;
+  --syk-muted: #8c94a3;
+
+  --syk-accent: #f59e0b;
+  --syk-accent-hover: #fbbf24;
+  --syk-accent-soft: rgba(245, 158, 11, 0.14);
+  --syk-accent-ring: rgba(245, 158, 11, 0.34);
+  --syk-accent-ink: #111317;
+
+  --syk-math-bg: #12151b;
+  --syk-math-border: #2f3747;
+  --syk-link: #7dd3fc;
+  --syk-shadow-drawer: -14px 0 42px -6px rgba(0, 0, 0, 0.65);
+
+  --syk-hl-a-bg: rgba(217, 119, 6, 0.16);
+  --syk-hl-a-border: #d97706;
+  --syk-hl-b-bg: rgba(59, 130, 246, 0.16);
+  --syk-hl-b-border: #3b82f6;
+  --syk-hl-c-bg: rgba(16, 185, 129, 0.16);
+  --syk-hl-c-border: #10b981;
+  --syk-hl-d-bg: rgba(244, 63, 94, 0.16);
+  --syk-hl-d-border: #f43f5e;
+}
+
+:root[data-paper-mode='sepia'] {
+  /* Sioyek Sepia Paper — archival book linen with espresso ink and antique amber */
+  --syk-bg: #e7dec8;
+  --syk-rail: #ede4cf;
+  --syk-paper: #f7f0df;
+  --syk-surface: #f2e9d4;
+  --syk-surface-subtle: #e9dec4;
+  --syk-surface-hover: #dfd2b5;
+  --syk-border: #d5c6a7;
+  --syk-border-strong: #bca984;
+
+  --syk-text: #2a2219;
+  --syk-text-secondary: #4c3f30;
+  --syk-muted: #766651;
+
+  --syk-accent: #b45309;
+  --syk-accent-hover: #92400e;
+  --syk-accent-soft: rgba(180, 83, 9, 0.12);
+  --syk-accent-ring: rgba(180, 83, 9, 0.28);
+  --syk-accent-ink: #fffbeb;
+
+  --syk-math-bg: #efe6d0;
+  --syk-math-border: #cbb994;
+  --syk-link: #1d4ed8;
+  --syk-shadow-drawer: -12px 0 36px -8px rgba(42, 34, 25, 0.22);
+
+  --syk-hl-a-bg: rgba(217, 119, 6, 0.15);
+  --syk-hl-a-border: #b45309;
+  --syk-hl-b-bg: rgba(37, 99, 235, 0.12);
+  --syk-hl-b-border: #2563eb;
+  --syk-hl-c-bg: rgba(5, 150, 105, 0.13);
+  --syk-hl-c-border: #059669;
+  --syk-hl-d-bg: rgba(225, 29, 72, 0.12);
+  --syk-hl-d-border: #e11d48;
+}
+
+:root[data-paper-mode='light'] {
+  /* Sioyek Daylight Paper — crisp academic monochrome with refined amber accents */
+  --syk-bg: #eef0f4;
+  --syk-rail: #f5f6f8;
+  --syk-paper: #ffffff;
+  --syk-surface: #f9fafb;
+  --syk-surface-subtle: #eff1f5;
+  --syk-surface-hover: #e5e8ef;
+  --syk-border: #dde1e8;
+  --syk-border-strong: #c2c8d4;
+
+  --syk-text: #161920;
+  --syk-text-secondary: #3c4352;
+  --syk-muted: #687182;
+
+  --syk-accent: #b45309;
+  --syk-accent-hover: #92400e;
+  --syk-accent-soft: rgba(180, 83, 9, 0.1);
+  --syk-accent-ring: rgba(180, 83, 9, 0.25);
+  --syk-accent-ink: #ffffff;
+
+  --syk-math-bg: #f6f7fa;
+  --syk-math-border: #d5dae3;
+  --syk-link: #1d5fa7;
+  --syk-shadow-drawer: -12px 0 36px -8px rgba(15, 23, 42, 0.18);
+
+  --syk-hl-a-bg: rgba(217, 119, 6, 0.13);
+  --syk-hl-a-border: #d97706;
+  --syk-hl-b-bg: rgba(37, 99, 235, 0.11);
+  --syk-hl-b-border: #2563eb;
+  --syk-hl-c-bg: rgba(5, 150, 105, 0.11);
+  --syk-hl-c-border: #059669;
+  --syk-hl-d-bg: rgba(225, 29, 72, 0.11);
+  --syk-hl-d-border: #e11d48;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--syk-bg);
+  color: var(--syk-text);
+  font-family:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-paper {
+  font-family: Charter, Georgia, 'Cambria', 'Times New Roman', serif;
+}
+
+code,
+pre,
+.font-mono {
+  font-family:
+    'JetBrains Mono',
+    'Fira Code',
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    monospace;
+}
+
+.syk-hl-a {
+  background-color: var(--syk-hl-a-bg);
+  border-left: 3px solid var(--syk-hl-a-border);
+}
+
+.syk-hl-b {
+  background-color: var(--syk-hl-b-bg);
+  border-left: 3px solid var(--syk-hl-b-border);
+}
+
+.syk-hl-c {
+  background-color: var(--syk-hl-c-bg);
+  border-left: 3px solid var(--syk-hl-c-border);
+}
+
+.syk-hl-d {
+  background-color: var(--syk-hl-d-bg);
+  border-left: 3px solid var(--syk-hl-d-border);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--syk-border-strong);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--syk-muted);
+}
