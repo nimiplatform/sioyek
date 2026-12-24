@@ -1,3 +1,9 @@
+> **Independent Nimi adaptation** of [ahrm/sioyek](https://github.com/ahrm/sioyek)
+>
+> Nimi maintains this unofficial fork. No upstream endorsement is implied. [Report issues with this version to Nimi](https://github.com/nimiplatform/nimi/issues).
+>
+> Upstream maintainers are welcome to take over the integration. We honor requests to remove it even when the license allows continued use. [Adaptation policy](https://github.com/nimiplatform/nimi/blob/main/OPEN_SOURCE_ADAPTATIONS.md) · [ecosystem@nimi.ai](mailto:ecosystem@nimi.ai)
+
 # Sioyek (Nimi App)
 
 Local-first, keyboard-driven research paper and textbook workstation adapted from [ahrm/sioyek](https://github.com/ahrm/sioyek) (upstream baseline commit `1d5534a`, GPL-3.0) for Nimi (`managed-web` + `web`).
